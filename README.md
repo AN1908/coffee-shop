@@ -1,4 +1,4 @@
-Coffee Shop 1 Landing Page - Next.js, TailwindCSS, Framer Motion Frontend Project
+Coffee Shop Landing Page - Next.js, TailwindCSS, Framer Motion Frontend Project
 
 Một trang landing page hiện đại, hoàn toàn tương thích với mọi thiết bị dành cho quán cà phê được xây dựng bằng Next.js 14, React, TypeScript và TailwindCSS. Dự án này thể hiện các hiệu ứng hoạt ảnh nâng cao, hiệu ứng cuộn mượt mà và giao diện người dùng đẹp mắt, hoàn hảo để học lập trình frontend hiện đại.
 
