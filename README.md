@@ -47,15 +47,15 @@ Một trang landing page hiện đại, hoàn toàn tương thích với mọi t
 
 ## ✨ Features
 
-- 🎨 **Modern UI Design** - Beautiful, clean interface with elegant typography
-- 📱 **Fully Responsive** - Optimized for mobile, tablet, and desktop
+- 🎨 **Modern UI Design** - Giao diện đẹp, gọn gàng với kiểu chữ trang nhã.
+- 📱 **Fully Responsive** - Tối ưu hóa cho thiết bị di động, máy tính bảng và máy tính để bàn
 - 🎬 **Smooth Animations** - GSAP ScrollTrigger, Framer Motion, and Locomotive Scroll
-- 🎥 **Video Background** - Autoplay video hero section
-- 🎯 **SEO Optimized** - Complete metadata, Open Graph, and Twitter Cards
-- ⚡ **Performance** - Optimized images, font loading, and code splitting
-- 🎭 **Interactive Elements** - Animated navigation menu, carousel, and scroll effects
-- 🔤 **Custom Fonts** - Google Fonts integration (Cormorant Upright, Open Sans)
-- 🎪 **Component-Based** - Modular, reusable React components
+- 🎥 **Video Background** - Video tự động phát
+- 🎯 **SEO Optimized** - Siêu dữ liệu đầy đủ, Open Graph và Twitter Cards
+- ⚡ **Performance** - Tối ưu hóa hình ảnh, tải phông chữ và phân tách mã.
+- 🎭 **Interactive Elements** - Menu điều hướng động, hiệu ứng băng chuyền và hiệu ứng cuộn
+- 🔤 **Custom Fonts** - Tích hợp Google Fonts (Cormorant Upright, Open Sans)
+- 🎪 **Component-Based** - Các thành phần React dạng mô-đun, có thể tái sử dụng.
 
 ---
 
@@ -76,9 +76,9 @@ Một trang landing page hiện đại, hoàn toàn tương thích với mọi t
 
 ### Additional Libraries
 
-- **[Swiper 11.1](https://swiperjs.com/)** - Touch slider for testimonials
-- **[React Icons 5.3](https://react-icons.github.io/react-icons/)** - Icon library
-- **[Split-Type](https://github.com/lukePeavey/SplitType)** - Text animation utility
+- **[Swiper 11.1](https://swiperjs.com/)** - Chạm vào thanh trượt để xem nhận xét.
+- **[React Icons 5.3](https://react-icons.github.io/react-icons/)** - Thư viện biểu tượng
+- **[Split-Type](https://github.com/lukePeavey/SplitType)** - Tiện ích hoạt hình văn bản
 
 ---
 ## 📁 Project Structure
